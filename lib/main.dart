@@ -6,7 +6,7 @@ void main() {
   runApp(const VolumnControllerApp());
 }
 
-const version = '1.0.4';
+const version = '1.1.0';
 
 class VolumnControllerApp extends StatelessWidget {
   const VolumnControllerApp({super.key});
